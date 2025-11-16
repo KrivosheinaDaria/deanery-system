@@ -1,0 +1,27 @@
+{
+  "name": "lab3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "seed": "node seeders/seed.js",
+    "student:print": "node scripts/student_print.js",
+    "student:add": "node scripts/student_add.js",
+    "student:delete": "node scripts/student_delete.js",
+    "student:update": "node scripts/student_update.js",
+    "session:add": "node scripts/session_add.js",
+    "scholarship:fill": "node scripts/scholarship_fill.js",
+    "scholarship:print": "node scripts/scholarship_print.js",
+    "session:find_bad_students": "node scripts/session_find_bad_students.js",
+    "group:average_marks": "node scripts/groups_average.js",
+    "student:with_scholarship_from_department": "node scripts/student_scholarship_and_department.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  }
+}
